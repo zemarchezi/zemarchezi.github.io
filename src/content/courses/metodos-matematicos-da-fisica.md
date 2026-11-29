@@ -56,6 +56,12 @@ materials:
   - title: "Lecture 16"
     type: note
     url: "/materials/metodos-matematicos-da-fisica/aula-16.pdf"
+  - title: "Lecture 17"
+    type: note
+    url: "/materials/metodos-matematicos-da-fisica/aula-17.pdf"
+  - title: "Lecture 18"
+    type: note
+    url: "/materials/metodos-matematicos-da-fisica/aula-18.pdf"
   - title: "Lecture 19"
     type: note
     url: "/materials/metodos-matematicos-da-fisica/aula-19.pdf"
