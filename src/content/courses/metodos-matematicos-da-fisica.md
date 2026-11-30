@@ -65,6 +65,9 @@ materials:
   - title: "Lecture 19"
     type: note
     url: "/materials/metodos-matematicos-da-fisica/aula-19.pdf"
+  - title: "Lecture 20"
+    type: note
+    url: "/materials/metodos-matematicos-da-fisica/aula-20.pdf"
 
   # - title: "Problems Set 01"
   #   type: note
