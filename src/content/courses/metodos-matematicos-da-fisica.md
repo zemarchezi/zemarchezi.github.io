@@ -68,6 +68,12 @@ materials:
   - title: "Lecture 20"
     type: note
     url: "/materials/metodos-matematicos-da-fisica/aula-20.pdf"
+  - title: "Lecture 21"
+    type: note
+    url: "/materials/metodos-matematicos-da-fisica/aula-21.pdf"
+  - title: "Lecture 22"
+    type: note
+    url: "/materials/metodos-matematicos-da-fisica/aula-22.pdf"
 
   # - title: "Problems Set 01"
   #   type: note
