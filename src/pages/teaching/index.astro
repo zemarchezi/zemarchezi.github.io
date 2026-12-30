@@ -8,9 +8,9 @@ const courses = (await getCollection('courses')).sort((a, b) =>
 ---
 
 <Layout
-  title="Courses — José Marchezi"
+  title="Teaching — José Marchezi"
   description="Courses, lectures, notes, and course materials."
-  activePath="/courses/"
+  activePath="/teaching/"
 >
   <section style="border-top:none;">
     <div class="wrap">
@@ -23,7 +23,7 @@ const courses = (await getCollection('courses')).sort((a, b) =>
       </div>
       <div class="course-list">
         {courses.map((course) => (
-          <a href={`/courses/${course.id}/`} class="course-row">
+          <a href={`/teaching/${course.id}/`} class="course-row">
             <span class="course-code">{course.data.code}</span>
             <div class="course-info">
               <h4>{course.data.name}</h4>

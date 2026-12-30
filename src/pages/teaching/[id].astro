@@ -24,11 +24,11 @@ const materialLabels: Record<string, string> = {
 <Layout
   title={`${course.data.code} · ${course.data.name} — José Marchezi`}
   description={course.data.summary}
-  activePath="/courses/"
+  activePath="/teaching/"
 >
   <section style="border-top:none;">
     <div class="wrap course-detail">
-      <a href="/courses/" class="back-link">← Courses</a>
+      <a href="/teaching/" class="back-link">← Teaching</a>
       <div class="eyebrow">{course.data.code} · {course.data.semester}</div>
       <h1 class="display">{course.data.name}</h1>
       <p class="course-summary">{course.data.summary}</p>
