@@ -20,6 +20,10 @@ export const terms: Record<string, string> = {
   'Geoscience Letters (2196--409)': 'Geoscience Letters',
   'Frontiers In Astronomy And Space Sciences': 'Frontiers in Astronomy and Space Sciences',
 
+  'Space Weather-The International Journal of Research and Applications': 'Space Weather',
+  'Journal of Geophysical Research-Space Physics': 'Journal of Geophysical Research: Space Physics',
+  'Frontiers In Astronomy and Space Sciences': 'Frontiers in Astronomy and Space Sciences',
+
   // Roles
   'Pesquisador Associado': 'Associate Researcher',
   'Pós Doutorado': 'Postdoctoral Researcher',

@@ -1,5 +1,205 @@
 {
-  "lattesUpdatedAt": "2026-12-09",
+  "lattesUpdatedAt": "2026-12-31",
+  "articles": [
+    {
+      "year": "2026",
+      "title": "New Observations of Cosmic Noise Absorption in the South American Magnetic Anomaly (SAMA) Using a Next-Generation Riometer",
+      "journal": "Space Weather-The International Journal of Research and Applications",
+      "doi": "10.1029/2025SW004781"
+    },
+    {
+      "year": "2026",
+      "title": "Peculiar Magnetosphere-Atmosphere Coupling and Its Impacts Over the South American Magnetic Anomaly Region",
+      "journal": "Journal of Geophysical Research-Space Physics",
+      "doi": "10.1029/2026ja035200"
+    },
+    {
+      "year": "2026",
+      "title": "On the Effects of the Solar Wind Structure in the Global Distribution of dBH/dt Spikes During Geomagnetic Storms",
+      "journal": "Journal of Geophysical Research-Space Physics",
+      "doi": "10.1029/2025JA034994"
+    },
+    {
+      "year": "2026",
+      "title": "Ionospheric Mechanisms Leading to Plasma-Bubble Zonal Drift Reversal and Deformation During the 12 November 2025 Geomagnetic Storm",
+      "journal": "Space Weather-The International Journal of Research and Applications",
+      "doi": "10.1029/2026SW005063"
+    },
+    {
+      "year": "2026",
+      "title": "A Statistical Threshold for Component-Wise Alfvénic Correlations in the Solar Wind: A Catalog of Long-Duration Intervals from 1999 to 2024",
+      "journal": "Solar Physics",
+      "doi": "10.1007/s11207-026-02770-7"
+    },
+    {
+      "year": "2025",
+      "title": "Space weather effects over SAMA during the extreme geomagnetic storm on May 10-11, 2024: disturbances of the neutral and ionized atmosphere",
+      "journal": "Frontiers In Astronomy and Space Sciences",
+      "doi": "10.3389/fspas.2025.1550635"
+    },
+    {
+      "year": "2025",
+      "title": "Temporal and Latitudinal Occurrences of Geomagnetic Pulsations Recorded in South America by the Embrace Magnetometer Network",
+      "journal": "Atmosphere",
+      "doi": "10.3390/atmos16060742"
+    },
+    {
+      "year": "2025",
+      "title": "Using Machine Learning Explainability Techniques to Examine Drivers of Ground Magnetic Field Localization",
+      "journal": "Space Weather-The International Journal of Research and Applications",
+      "doi": "10.1029/2025SW004391"
+    },
+    {
+      "year": "2025",
+      "title": "Localized geomagnetic disturbances: a statistical analysis of spatial scale",
+      "journal": "Frontiers In Astronomy and Space Sciences",
+      "doi": "10.3389/fspas.2025.1610276"
+    },
+    {
+      "year": "2025",
+      "title": "Extra Ionization Causing the Anomalous Auroral Sporadic E Layer (Es_a) Over the Equatorial Brazilian Region During the Recovery Phase of the Magnetic Storm on 10 May 2024",
+      "journal": "Space Weather-The International Journal of Research and Applications",
+      "doi": "10.1029/2025sw004669"
+    },
+    {
+      "year": "2024",
+      "title": "Ultra-relativistic electron flux enhancement under persistent high speed solar wind stream",
+      "journal": "Frontiers In Astronomy and Space Sciences",
+      "doi": "10.3389/fspas.2024.1478489"
+    },
+    {
+      "year": "2023",
+      "title": "The 14 December 2020 Total Solar Eclipse Effects on Geomagnetic Field Variations and Plasma Density Over South America",
+      "journal": "Journal of Geophysical Research-Space Physics",
+      "doi": "10.1029/2022ja030775"
+    },
+    {
+      "year": "2023",
+      "title": "Analysis of the different physical mechanisms in the atypical sporadic E (Es) layer occurrence over a low latitude region in the Brazilian sector",
+      "journal": "Frontiers In Astronomy and Space Sciences",
+      "doi": "10.3389/fspas.2023.1193268"
+    },
+    {
+      "year": "2023",
+      "title": "Probabilistic Forecasting of Ground Magnetic Perturbation Spikes at Mid-Latitude Stations",
+      "journal": "Space Weather-The International Journal of Research and Applications",
+      "doi": "10.1029/2023SW003446"
+    },
+    {
+      "year": "2023",
+      "title": "High-Energy Electron Flux Enhancement Pattern in the Outer Radiation Belt in Response to the Interplanetary Coronal Mass Ejections",
+      "journal": "Journal of Geophysical Research-Space Physics",
+      "doi": "10.1029/2023JA031360"
+    },
+    {
+      "year": "2023",
+      "title": "Why can the auroral-type sporadic E layer be detected over the South America Magnetic Anomaly (SAMA) region? An investigation of a case study under the influence of the high-speed solar wind stream",
+      "journal": "Frontiers In Astronomy and Space Sciences",
+      "doi": "10.3389/fspas.2023.1197430"
+    },
+    {
+      "year": "2022",
+      "title": "New Findings Relating Tidal Variability and Solar Activity in the Low Latitude MLT Region",
+      "journal": "Journal of Geophysical Research-Space Physics",
+      "doi": "10.1029/2021JA030239"
+    },
+    {
+      "year": "2022",
+      "title": "A multi-instrumental and modeling analysis of the ionospheric responses to the solar eclipse on 14 December 2020 over the Brazilian region",
+      "journal": "Annales Geophysicae",
+      "doi": "10.5194/angeo-40-191-2022"
+    },
+    {
+      "year": "2022",
+      "title": "Electron Flux Variability and Ultra-Low Frequency Wave Activity in the Outer Radiation Belt Under the Influence of Interplanetary Coronal Mass Ejections and High-Speed Solar Wind Streams: A Statistical Analysis From the Van Allen Probes Era",
+      "journal": "Journal of Geophysical Research-Space Physics",
+      "doi": "10.1029/2021JA029887"
+    },
+    {
+      "year": "2022",
+      "title": "The role of the inner radiation belt dynamic in the generation of auroral-type sporadic E-layers over south American magnetic anomaly",
+      "journal": "Frontiers In Astronomy and Space Sciences",
+      "doi": "10.3389/fspas.2022.970308"
+    },
+    {
+      "year": "2022",
+      "title": "Analysis of the Sporadic-E Layer Behavior in Different American Stations during the Days around the September 2017 Geomagnetic Storm",
+      "journal": "Atmosphere",
+      "doi": "10.3390/atmos13101714"
+    },
+    {
+      "year": "2022",
+      "title": "Global modeling of the inner magnetosphere under the influence of a magnetic cloud associated with an interplanetary coronal mass ejection: Energy conversion and ultra-low frequency wave activity",
+      "journal": "Journal of Geophysical Research-Space Physics",
+      "doi": "10.1029/2022ja030615"
+    },
+    {
+      "year": "2021",
+      "title": "High-energy electron flux enhancement pattern in the outer radiation belt in response to the Alfvénic fluctuations within high-speed solar wind stream: A statistical analysis",
+      "journal": "Journal of Geophysical Research-Space Physics",
+      "doi": "10.1029/2021ja029363"
+    },
+    {
+      "year": "2020",
+      "title": "Electromagnetic Ion Cyclotron Waves Pattern Recognition Based on a Deep Learning Technique: Bag-of-Features Algorithm Applied to Spectrograms",
+      "journal": "Astrophysical Journal Supplement Series",
+      "doi": "10.3847/1538-4365/ab9697"
+    },
+    {
+      "year": "2020",
+      "title": "Dynamic mechanisms associated with high-energy electron flux dropout in the Earth's outer radiation belt under the influence of a coronal mass ejection sheath region",
+      "journal": "Journal of Geophysical Research-Space Physics",
+      "doi": "10.1029/2020ja028492"
+    },
+    {
+      "year": "2019",
+      "title": "On the Contribution of EMIC Waves to the Reconfiguration of the Relativistic Electron Butterfly Pitch Angle Distribution Shape on 2014 September 12-A Case Study",
+      "journal": "Astrophysical Journal",
+      "doi": "10.3847/1538-4357/aaf970"
+    },
+    {
+      "year": "2019",
+      "title": "Contribution of ULF wave activity to the global recovery of the outer radiation belt during the passage of a high-speed solar wind stream observed in September 2014",
+      "journal": "Journal of Geophysical Research-Space Physics",
+      "doi": "10.1029/2018ja026184"
+    },
+    {
+      "year": "2019",
+      "title": "A Global Magnetohydrodynamic Simulation Study of Ultra-low-frequency Wave Activity in the Inner Magnetosphere: Corotating Interaction Region + Alfvénic Fluctuations",
+      "journal": "Astrophysical Journal",
+      "doi": "10.3847/1538-4357/ab4db5"
+    },
+    {
+      "year": "2017",
+      "title": "The Role of Solar Wind Structures in the Generation of ULF Waves in the Inner Magnetosphere",
+      "journal": "Solar Physics",
+      "doi": "10.1007/s11207-017-1113-4"
+    },
+    {
+      "year": "2017",
+      "title": "Acceleration of radiation belt electrons and the role of the average interplanetary magnetic field B z component in high speed streams",
+      "journal": "Journal of Geophysical Research-Space Physics",
+      "doi": "10.1002/2017ja024187"
+    },
+    {
+      "year": "2016",
+      "title": "A neural network approach for identifying particle pitch angle distributions in Van Allen Probes data",
+      "journal": "Space Weather-The International Journal of Research and Applications",
+      "doi": "10.1002/2015sw001349"
+    },
+    {
+      "year": "2016",
+      "title": "Comparison of geophysical patterns in the southern hemisphere mid-latitude region",
+      "journal": "Advances In Space Research",
+      "doi": "10.1016/j.asr.2016.04.003"
+    },
+    {
+      "year": "2015",
+      "title": "Outer radiation belt dropout dynamics following the arrival of two interplanetary coronal mass ejections",
+      "journal": "Geophysical Research Letters",
+      "doi": "10.1002/2015gl067066"
+    }
+  ],
   "positions": [
     {
       "institution": "Instituto Nacional de Pesquisas Espaciais",

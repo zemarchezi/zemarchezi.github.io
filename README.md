@@ -17,7 +17,9 @@ npm run dev
 
 Cada disciplina é um arquivo Markdown em `src/content/courses/`. Ver `src/content.config.ts` para o schema.
 
-## CV (sincronizado do Lattes)
+## CV e publicações (sincronizados do Lattes)
+
+A lista de artigos em `/research/` junta o Lattes e o ORCID, com os autores buscados no Crossref.
 
 A página `/cv/` é montada a partir de `src/data/lattes.json`, gerado por `scripts/sync-lattes.mjs`.
 O GitHub Actions roda o script a cada deploy e no dia 1º de cada mês. Se o CNPq não responder, o

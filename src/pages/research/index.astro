@@ -85,9 +85,9 @@ const publications = await getPublications();
         </div>
         <div class="section-note">
           {publications.length} peer-reviewed articles, synced from
-          {' '}<a href="https://orcid.org/0000-0002-2904-6411" target="_blank" rel="noopener noreferrer">ORCID</a>
-          {' '}at build time · full record also on
-          {' '}<a href="http://lattes.cnpq.br/6703205246809109" target="_blank" rel="noopener noreferrer">Lattes</a>.
+          {' '}<a href="http://lattes.cnpq.br/6703205246809109" target="_blank" rel="noopener noreferrer">Lattes</a>
+          {' '}and
+          {' '}<a href="https://orcid.org/0000-0002-2904-6411" target="_blank" rel="noopener noreferrer">ORCID</a>.
         </div>
       </div>
 
@@ -97,7 +97,7 @@ const publications = await getPublications();
             <span class="pub-year">{pub.year}</span>
             <div class="pub-info">
               <h4><a href={`https://doi.org/${pub.doi}`} target="_blank" rel="noopener noreferrer">{pub.title}</a></h4>
-              <span>{pub.authors} · {pub.venue}</span>
+              <span>{[pub.authors, pub.venue].filter(Boolean).join(' · ')}</span>
             </div>
             <span class="pub-tag">{pub.doi}</span>
           </li>

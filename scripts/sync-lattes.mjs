@@ -1,4 +1,5 @@
-// Downloads the public Lattes CV and saves the fields used by /cv/ to src/data/lattes.json.
+// Downloads the public Lattes CV and saves the fields used by /cv/ and /research/
+// to src/data/lattes.json.
 //
 //   npm run sync:lattes
 //
@@ -16,10 +17,18 @@ const LATTES_ID = '6703205246809109';
 const BASE = `https://busca-cv-lattes-api.cnpq.br/busca-textual-api/v1/busca-curriculo/cv/${LATTES_ID}`;
 const OUTPUT = new URL('../src/data/lattes.json', import.meta.url);
 
-async function request(path) {
+async function request(path, body) {
+  const options = body && {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(body),
+  };
   for (let attempt = 1; ; attempt++) {
     try {
-      const res = await fetch(`${BASE}/${path}`, { signal: AbortSignal.timeout(30_000) });
+      const res = await fetch(`${BASE}/${path}`, {
+        ...options,
+        signal: AbortSignal.timeout(30_000),
+      });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       return await res.text();
     } catch (error) {
@@ -90,8 +99,25 @@ function parseAwards(xml) {
   }));
 }
 
+// Journal articles only: Lattes also lists abstracts and talks among the "productions".
+// Author lists are not saved because Lattes often has them incomplete.
+async function fetchArticles() {
+  const { seqs } = JSON.parse(await request('producao/sequencias'));
+  const items = JSON.parse(await request('producao/por-sequencias?idiomaAplicacao=1', seqs));
+
+  return items
+    .filter((p) => p.subTipoproducao?.startsWith('Artigos') && p.producaoNomeTipo === 'Completo')
+    .map((p) => ({
+      year: clean(p.anoProducao),
+      title: clean(p.tituloProducao).replace(/<[^>]+>/g, ''),
+      journal: clean(p.nmePeriodico || p.tituloPeriodicoPublic),
+      doi: clean(p.urlProducao).match(/10\.\d{4,9}\/\S+/)?.[0] ?? '',
+    }));
+}
+
 async function main() {
-  const [structure, positions, education, awards, supervision, software, events] = await Promise.all([
+  const [structure, positions, education, awards, supervision, software, events, articles] =
+    await Promise.all([
     request('estrutura'),
     request('secao.xml?secao=atuacoes'),
     request('secao.xml?secao=formacao'),
@@ -99,6 +125,7 @@ async function main() {
     request('orientacoes?idiomaAplicacao=1'),
     request('patentes?idiomaAplicacao=1'),
     request('eventos?idiomaAplicacao=1'),
+    fetchArticles(),
   ]);
 
   // "DDMMYYYY" -> "YYYY-MM-DD"
@@ -106,6 +133,7 @@ async function main() {
 
   const data = {
     lattesUpdatedAt: updated.replace(/^(\d\d)(\d\d)(\d{4})$/, '$3-$2-$1'),
+    articles,
     positions: parsePositions(positions),
     education: parseEducation(education),
     awards: parseAwards(awards),
