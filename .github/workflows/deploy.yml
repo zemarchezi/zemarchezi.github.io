@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Monthly rebuild to pick up changes from Lattes and ORCID (1st day, 09:00 UTC).
+  schedule:
+    - cron: '0 9 1 * *'
 
 permissions:
   contents: read
@@ -20,6 +23,11 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
+      # If CNPq does not answer, the build goes on with the copy saved in the repository.
+      - name: Sync CV from Lattes
+        run: node scripts/sync-lattes.mjs
+        continue-on-error: true
 
       - name: Install, build, and upload
         uses: withastro/action@v3

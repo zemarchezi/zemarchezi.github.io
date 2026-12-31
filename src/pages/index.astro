@@ -10,22 +10,18 @@ const courses = (await getCollection('courses')).sort((a, b) =>
 
 <Layout activePath="/">
   <section class="hero" style="border-top:none;">
-    <div class="wrap hero-grid">
-      <div>
-        <div class="eyebrow">Space Weather · Radiation Belt Physics</div>
-        <h1 class="hero-sub">
-          José Paulo Marchezi — Physicist | Space Scientist
-        </h1>
-        <div class="hero-cta">
-          <a href="/research/" class="btn primary">View research</a>
-          <a href="/teaching/" class="btn ghost">Teaching →</a>
-        </div>
-      </div>
-
-      <div>
-        <BeltAnimation />
+    <div class="wrap">
+      <div class="eyebrow">Space Weather · Radiation Belt Physics</div>
+      <h1 class="hero-sub">
+        José Paulo Marchezi — Physicist | Space Scientist
+      </h1>
+      <div class="hero-cta">
+        <a href="/research/" class="btn primary">View research</a>
+        <a href="/teaching/" class="btn ghost">Teaching →</a>
       </div>
     </div>
+
+    <BeltAnimation />
   </section>
 
   <section id="research">
@@ -114,18 +110,10 @@ const courses = (await getCollection('courses')).sort((a, b) =>
 
 <style>
   .hero {
-    position: relative;
-    padding: 100px 0 80px;
-    overflow: hidden;
+    padding: 56px 0 0;
   }
-  .hero-grid {
-    display: grid;
-    grid-template-columns: 1.05fr 0.95fr;
-    gap: 40px;
-    align-items: center;
-  }
-  .hero-grid > div {
-    min-width: 0;
+  .hero .wrap {
+    margin-bottom: 44px;
   }
   .eyebrow {
     font-family: var(--font-mono);
@@ -147,16 +135,5 @@ const courses = (await getCollection('courses')).sort((a, b) =>
   .hero-cta {
     display: flex;
     gap: 14px;
-  }
-
-  @media (max-width: 860px) {
-    .hero-grid {
-      grid-template-columns: 1fr;
-    }
-    .hero-grid > div:last-child {
-      order: -1;
-      max-width: 360px;
-      margin: 0 auto;
-    }
   }
 </style>

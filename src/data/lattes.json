@@ -1,0 +1,359 @@
+{
+  "lattesUpdatedAt": "2026-12-09",
+  "positions": [
+    {
+      "institution": "Instituto Nacional de Pesquisas Espaciais",
+      "role": "Iniciação Científica",
+      "kind": "Bolsista PIBIC/CNPq",
+      "start": "2010",
+      "end": "2011"
+    },
+    {
+      "institution": "Instituto Nacional de Pesquisas Espaciais",
+      "role": "Estagiário",
+      "kind": "Estagio no CRS/CCR/INPE-MCT",
+      "start": "2011",
+      "end": "2013"
+    },
+    {
+      "institution": "Instituto Nacional de Pesquisas Espaciais",
+      "role": "Iniciação Científica",
+      "kind": "Bolsista PIBIC/CNPq",
+      "start": "2013",
+      "end": "2014"
+    },
+    {
+      "institution": "Instituto Nacional de Pesquisas Espaciais",
+      "role": "Mestrado",
+      "kind": "Bolsista",
+      "start": "2014",
+      "end": "2016"
+    },
+    {
+      "institution": "Instituto Nacional de Pesquisas Espaciais",
+      "role": "Doutorado",
+      "kind": "Bolsista",
+      "start": "2016",
+      "end": "2020"
+    },
+    {
+      "institution": "Instituto Nacional de Pesquisas Espaciais",
+      "role": "Pós doc",
+      "kind": "Bolsista",
+      "start": "2021",
+      "end": "2022"
+    },
+    {
+      "institution": "Instituto Nacional de Pesquisas Espaciais",
+      "role": "Pesquisador Associado",
+      "kind": "Bolsista",
+      "start": "2025",
+      "end": ""
+    },
+    {
+      "institution": "Alternativa Pré Vestibular Popular",
+      "role": "Educador da disciplina de Física",
+      "kind": "Educador",
+      "start": "2011",
+      "end": "2011"
+    },
+    {
+      "institution": "Líder Cursos Preparatórios",
+      "role": "Tutor da disciplina de física",
+      "kind": "Educador",
+      "start": "2012",
+      "end": "2012"
+    },
+    {
+      "institution": "Dom Rock",
+      "role": "Cientista de dados",
+      "kind": "",
+      "start": "2019",
+      "end": "2021"
+    },
+    {
+      "institution": "NASA - Goddard Space Flight Center",
+      "role": "Pesquisador de Doutorado",
+      "kind": "Pesquisador Visitante",
+      "start": "2018",
+      "end": "2019"
+    },
+    {
+      "institution": "State-Key Laboratory for Space Weather, NSSC, CAS",
+      "role": "Pós Doutorado",
+      "kind": "Bolsista",
+      "start": "2021",
+      "end": "2022"
+    },
+    {
+      "institution": "University of New Hampshire",
+      "role": "Postdoctoral Research Associate",
+      "kind": "Bolsista",
+      "start": "2022",
+      "end": "2024"
+    },
+    {
+      "institution": "Remote Sensing",
+      "role": "",
+      "kind": "Revisor de periódico",
+      "start": "2023",
+      "end": ""
+    },
+    {
+      "institution": "SPACE WEATHER-THE INTERNATIONAL JOURNAL OF RESEARCH AND APPLICATIONS",
+      "role": "",
+      "kind": "Revisor de periódico",
+      "start": "2023",
+      "end": ""
+    },
+    {
+      "institution": "Atmosphere",
+      "role": "",
+      "kind": "Revisor de periódico",
+      "start": "2023",
+      "end": ""
+    },
+    {
+      "institution": "Universidade Estadual de Campinas",
+      "role": "Pós Doutorado",
+      "kind": "Bolsista",
+      "start": "2024",
+      "end": ""
+    },
+    {
+      "institution": "Universe",
+      "role": "",
+      "kind": "Revisor de periódico",
+      "start": "2024",
+      "end": ""
+    },
+    {
+      "institution": "Journal of Geophysical Research - Machine Learning and Computation",
+      "role": "",
+      "kind": "Revisor de periódico",
+      "start": "2024",
+      "end": ""
+    },
+    {
+      "institution": "Universidade do Vale do Paraíba",
+      "role": "Estagiário",
+      "kind": "Estagio",
+      "start": "2017",
+      "end": "2017"
+    },
+    {
+      "institution": "Colégio Estadual Manoel Ribas",
+      "role": "Estagiário",
+      "kind": "Estagio",
+      "start": "2013",
+      "end": "2013"
+    },
+    {
+      "institution": "Geoscience Letters (2196--409)",
+      "role": "",
+      "kind": "Revisor de periódico",
+      "start": "2026",
+      "end": ""
+    },
+    {
+      "institution": "Geoscience Letters (2196--409)",
+      "role": "",
+      "kind": "Revisor de periódico",
+      "start": "2026",
+      "end": ""
+    },
+    {
+      "institution": "Frontiers In Astronomy And Space Sciences",
+      "role": "",
+      "kind": "Membro de corpo editorial",
+      "start": "2026",
+      "end": ""
+    }
+  ],
+  "education": [
+    {
+      "level": "GRADUACAO",
+      "course": "Fisica Licenciatura Plena",
+      "institution": "Universidade Federal de Santa Maria",
+      "start": "2009",
+      "end": "2013",
+      "thesis": "",
+      "advisor": ""
+    },
+    {
+      "level": "ESPECIALIZACAO",
+      "course": "Comunicação Quântica",
+      "institution": "UNIVERSIDADE SENAI CIMATEC",
+      "start": "2025",
+      "end": "2026",
+      "thesis": "",
+      "advisor": ""
+    },
+    {
+      "level": "ESPECIALIZACAO",
+      "course": "Computação Quântica",
+      "institution": "UNIVERSIDADE SENAI CIMATEC",
+      "start": "2025",
+      "end": "2026",
+      "thesis": "",
+      "advisor": ""
+    },
+    {
+      "level": "MESTRADO",
+      "course": "Geofísica Espacial",
+      "institution": "Instituto Nacional de Pesquisas Espaciais",
+      "start": "2014",
+      "end": "2016",
+      "thesis": "Identificação de Pulsações Geomagnéticas Detectadas na Rede de Magnetômetros do Embrace.",
+      "advisor": "Odim Mendes Júnior"
+    },
+    {
+      "level": "DOUTORADO",
+      "course": "Geofísica Espacial",
+      "institution": "Instituto Nacional de Pesquisas Espaciais",
+      "start": "2016",
+      "end": "2020",
+      "thesis": "Evaluation of ULF Activity on electron transportation in the outer radiation belt",
+      "advisor": "Ligia Alves da Silva"
+    }
+  ],
+  "awards": [
+    {
+      "year": "2011",
+      "name": "Travel Award to Partipate on the IUGG general Assembly 2011",
+      "entity": "IUGG"
+    },
+    {
+      "year": "2015",
+      "name": "Travel Grand Awarded to participate in the ICTP Conference of Earth-Space & Education",
+      "entity": "ICTP"
+    },
+    {
+      "year": "2017",
+      "name": "Travel grand Awarded to participate in the 3rd IAGA School and the IAPSO-IAMAS-IAGA Joint Assembly 2017",
+      "entity": "IAGA"
+    },
+    {
+      "year": "2017",
+      "name": "Bolsa sanduiche programa PrInt/CAPES",
+      "entity": "Capes"
+    },
+    {
+      "year": "2020",
+      "name": "Top Downloaded Paper 2018-2019 in JGR Space Physics (Co-author) https://doi.org/10.1029/2018JA026184",
+      "entity": "John Wiley & Sons, Inc."
+    },
+    {
+      "year": "2022",
+      "name": "2º Lugar no QHack 2022 Open Hackathon - Quantum Chemistry Challenge",
+      "entity": "XanaduAI"
+    },
+    {
+      "year": "2022",
+      "name": "Award of Merit",
+      "entity": "Frontier Development Lab"
+    },
+    {
+      "year": "2022",
+      "name": "Grant Awarded to participate in the Geomagnetically Induced Currents and Power Systems Innovation Lab",
+      "entity": "UCAR"
+    },
+    {
+      "year": "2023",
+      "name": "GEM Student Poster Competition Winners (orientador / co-autor)",
+      "entity": "Geospace Environment Modeling (GEM)"
+    }
+  ],
+  "supervision": [
+    {
+      "year": "2026",
+      "student": "Javier Ignacio Silva Navarrete",
+      "level": "Tese de doutorado",
+      "ongoing": true,
+      "coAdvisor": false,
+      "title": "Anisotropy of the electron flux in the young solar wind and the response in the inner magnetosphere",
+      "institution": "Instituto Nacional de Pesquisas Espaciais"
+    },
+    {
+      "year": "2026",
+      "student": "José Antonio de Carvalho Neto",
+      "level": "Iniciação Científica",
+      "ongoing": true,
+      "coAdvisor": false,
+      "title": "Predição de Perturbações Geomagnéticas em Baixas Latitudes com Machine Learning e Desenvolvimento de Plataforma Web para Monitoramento em Tempo Real",
+      "institution": "Instituto Federal de São Paulo"
+    },
+    {
+      "year": "2025",
+      "student": "Edu P. Rockenbach",
+      "level": "Dissertação de mestrado",
+      "ongoing": true,
+      "coAdvisor": false,
+      "title": "The influence of radial diffusion driven by ULF waves and pitch angle diffusion driven by chorus waves on relativistic electron flux variability in Saturn’s radiation belt before and after long quiescent period: the Earth is used as a prototype",
+      "institution": "Instituto Nacional de Pesquisas Espaciais"
+    },
+    {
+      "year": "2025",
+      "student": "Ana Carolina Nunes Pereira",
+      "level": "Iniciação Científica",
+      "ongoing": true,
+      "coAdvisor": false,
+      "title": "Estudo e Desenvolvimento de um Instrumento Compacto para Medidas de Campos Elétricos e Magnéticos em Nanossatélites",
+      "institution": "Universidade de Brasília"
+    },
+    {
+      "year": "2022",
+      "student": "Michael Coughlan",
+      "level": "Tese de doutorado",
+      "ongoing": false,
+      "coAdvisor": true,
+      "title": "Probabilistic Forecasting of Ground Magnetic Perturbation Spikes at Mid Latitude Stations",
+      "institution": "University of New Hampshire"
+    },
+    {
+      "year": "2022",
+      "student": "Raman Mukundan",
+      "level": "Tese de doutorado",
+      "ongoing": false,
+      "coAdvisor": true,
+      "title": "Neural network spherical elementary currents Modeling",
+      "institution": "University of New Hampshire"
+    }
+  ],
+  "software": [
+    {
+      "year": "2024",
+      "name": "pyGroundMag",
+      "registration": "BR512024003176-6"
+    },
+    {
+      "year": "2024",
+      "name": "pyGenFit",
+      "registration": "BR512024003177-4"
+    },
+    {
+      "year": "2024",
+      "name": "PySatData",
+      "registration": "BR512024003175-8"
+    },
+    {
+      "year": "2024",
+      "name": "pyWavelab - suite de ferramentas para análise Wavelet",
+      "registration": "BR512024003215-0"
+    }
+  ],
+  "events": [
+    {
+      "year": "2026",
+      "name": "GSST/CBERS-5 International Symposium on Machine Learning in Heliophysics and Space Weather"
+    },
+    {
+      "year": "2025",
+      "name": "11th Annual BRICS Astronomy Working Group (BAWG) Workshop"
+    },
+    {
+      "year": "2019",
+      "name": "Miniescola de Física Espacial"
+    }
+  ]
+}

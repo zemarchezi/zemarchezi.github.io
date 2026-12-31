@@ -326,7 +326,7 @@ footer a:hover {
   nav.wrap {
     flex-wrap: wrap;
     height: auto;
-    padding: 12px 0;
+    padding: 12px 32px;
     gap: 10px 24px;
   }
   .navlinks {

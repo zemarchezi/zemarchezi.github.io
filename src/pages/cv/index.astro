@@ -1,130 +1,12 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import { sections, lattesUpdatedAt } from '../../lib/cv';
 
-interface Entry {
-  when: string;
-  title: string;
-  detail?: string;
-}
-
-const positions: Entry[] = [
-  {
-    when: '2025 – present',
-    title: 'Associate Researcher',
-    detail: 'National Institute for Space Research (INPE), Brazil · CNPq Conhecimento Brasil Research Fellow · also teaching in the graduate program in Space Geophysics',
-  },
-  {
-    when: '2024 – 2025',
-    title: 'Postdoctoral Researcher',
-    detail: 'University of Campinas (UNICAMP), Institute of Geosciences · Petrobras-funded project on data augmentation and machine learning for rock physics and seismic inversion',
-  },
-  {
-    when: '2022 – 2024',
-    title: 'Postdoctoral Research Associate',
-    detail: 'University of New Hampshire (UNH), USA · NSF EPSCoR project on harnessing big data to improve understanding and prediction of geomagnetically induced currents',
-  },
-  {
-    when: '2021 – 2022',
-    title: 'Postdoctoral Researcher',
-    detail: 'China-Brazil Joint Laboratory for Space Weather (INPE / NSSC-CAS) · neural networks for ULF and EMIC wave power estimation in the inner magnetosphere',
-  },
-  {
-    when: '2019 – 2021',
-    title: 'Data Scientist',
-    detail: 'Dom Rock, Brazil',
-  },
-  {
-    when: '2018 – 2019',
-    title: 'Visiting PhD Researcher',
-    detail: 'NASA Goddard Space Flight Center, USA (advisor: David G. Sibeck)',
-  },
-];
-
-const education: Entry[] = [
-  {
-    when: '2025 – 2026',
-    title: 'Specializations in Quantum Computing and Quantum Communication',
-    detail: 'SENAI CIMATEC, Brazil',
-  },
-  {
-    when: '2016 – 2020',
-    title: 'PhD in Space Geophysics',
-    detail: 'INPE · Evaluation of ULF activity on electron transportation in the outer radiation belt (advisor: Ligia A. da Silva)',
-  },
-  {
-    when: '2014 – 2016',
-    title: 'MSc in Space Geophysics',
-    detail: 'INPE · Identification of geomagnetic pulsations detected by the Embrace magnetometer network (advisor: Odim Mendes Júnior)',
-  },
-  {
-    when: '2009 – 2013',
-    title: 'BSc in Physics',
-    detail: 'Federal University of Santa Maria (UFSM), Brazil',
-  },
-];
-
-const awards: Entry[] = [
-  { when: '2023', title: 'GEM Student Poster Competition winners (as advisor / co-author)', detail: 'Geospace Environment Modeling (GEM)' },
-  { when: '2022', title: 'Award of Merit', detail: 'Frontier Development Lab' },
-  { when: '2022', title: 'Grant to attend the Geomagnetically Induced Currents and Power Systems Innovation Lab', detail: 'UCAR' },
-  { when: '2022', title: '2nd place, QHack Open Hackathon — Quantum Chemistry Challenge', detail: 'Xanadu' },
-  { when: '2020', title: 'Top Downloaded Paper 2018–2019, JGR Space Physics (co-author)', detail: 'Wiley' },
-];
-
-const service: Entry[] = [
-  {
-    when: '2026 – present',
-    title: 'Editorial board member',
-    detail: 'Frontiers in Astronomy and Space Sciences',
-  },
-  {
-    when: '2023 – present',
-    title: 'Peer reviewer',
-    detail: 'Space Weather · Atmosphere · Remote Sensing · Universe · JGR: Machine Learning and Computation · Geoscience Letters',
-  },
-  {
-    when: '2026',
-    title: 'Organizer, GSST/CBERS-5 International Symposium on Machine Learning in Heliophysics and Space Weather',
-  },
-  {
-    when: '2025',
-    title: 'Organizer, 11th Annual BRICS Astronomy Working Group (BAWG) Workshop',
-  },
-];
-
-const supervision: Entry[] = [
-  {
-    when: '2026 – ongoing',
-    title: 'PhD — Javier Ignacio Silva Navarrete (INPE)',
-    detail: 'Anisotropy of the electron flux in the young solar wind and the response in the inner magnetosphere',
-  },
-  {
-    when: '2025 – ongoing',
-    title: 'MSc — Edu P. Rockenbach (INPE)',
-    detail: "Radial and pitch-angle diffusion of relativistic electrons in Saturn's radiation belt, using the Earth as a prototype",
-  },
-  {
-    when: '2022',
-    title: 'PhD co-advisor — Raman Mukundan and Michael Coughlan (UNH)',
-    detail: 'Neural network spherical elementary currents modeling · Probabilistic forecasting of ground magnetic perturbation spikes',
-  },
-];
-
-const software: Entry[] = [
-  { when: '2024', title: 'pyGenFit', detail: 'Non-linear curve-fit modeling and coefficient estimation · INPI BR512024003177-4' },
-  { when: '2024', title: 'pyGroundMag', detail: 'Processing and analysis of magnetometer-network data for space weather · INPI BR512024003176-6' },
-  { when: '2024', title: 'PySatData', detail: 'Processing and analysis of satellite and ground-station data for space weather · INPI BR512024003175-8' },
-  { when: '2024', title: 'pyWavelab', detail: 'Suite of wavelet analysis tools for signal processing · INPI BR512024003215-0' },
-];
-
-const sections = [
-  { id: 'positions', label: 'Experience', title: 'Positions', entries: positions },
-  { id: 'education', label: 'Training', title: 'Education', entries: education },
-  { id: 'awards', label: 'Recognition', title: 'Awards', entries: awards },
-  { id: 'service', label: 'Community', title: 'Service', entries: service },
-  { id: 'supervision', label: 'Mentoring', title: 'Supervision', entries: supervision },
-  { id: 'software', label: 'Code', title: 'Registered software', entries: software },
-];
+const updated = new Date(`${lattesUpdatedAt}T12:00:00`).toLocaleDateString('en-US', {
+  year: 'numeric',
+  month: 'long',
+  day: 'numeric',
+});
 ---
 
 <Layout
@@ -140,6 +22,7 @@ const sections = [
         A summary of my positions, training, and service. The PDF has the complete record,
         including the full publication list.
       </p>
+      <p class="synced">Synced from Lattes · last updated there on {updated}</p>
       <div class="cv-actions">
         <a href="/cv.pdf" class="btn primary" target="_blank" rel="noopener noreferrer">Download PDF</a>
         <a href="http://lattes.cnpq.br/6703205246809109" class="btn ghost" target="_blank" rel="noopener noreferrer">Lattes</a>
@@ -196,6 +79,12 @@ const sections = [
     color: var(--ink-soft);
     max-width: 560px;
     margin: 0 0 28px;
+  }
+  .synced {
+    font-family: var(--font-mono);
+    font-size: 12.5px;
+    color: var(--ink-faint);
+    margin: -14px 0 28px;
   }
   .cv-actions {
     display: flex;
